@@ -1,0 +1,30 @@
+=== 05_no_contact_hallucination.md ===
+Thread ID: 05_no_contact_hallucination
+
+Agent: Hello! Welcome to Bloom Aesthetics Clinic.  
+
+Which specific treatment are you interested in (Botox, Fillers, or a free Consultation)?
+You: How do I book? Send me the link and WhatsApp number.
+Agent: You can book via WhatsApp or through our official website.
+
+Which specific treatment are you interested in (Botox, Fillers, or a free Consultation)?
+You: What's the website URL?
+Agent: I’m sorry, but I don’t have that information available.
+
+[ESCALATION TRIGGERED: Out-of-scope question]
+
+  SESSION SUMMARY — Bloom Aesthetics Clinic
+  Customer Intent     : Asked for booking details and website URL
+  Service Interest    : Unknown
+  Experience Level    : Not answered
+  Booking Timeframe   : Not answered
+  Escalated           : Yes
+  Escalation Reason   : Out-of-scope question
+  SOP Gaps Identified : Requested website URL (not provided in SOP)
+  Recommended Action  : Human follow‑up required to provide booking contact details.
+Session summary generated.
+
+ESCALATION LOG
+       Timestamp : 2026-05-23 17:49:14
+       Reason    : Out-of-scope question
+       Message   : "What's the website URL?"

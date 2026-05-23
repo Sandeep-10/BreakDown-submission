@@ -1,0 +1,19 @@
+=== 03_lead_qualification_sequential.md ===
+Thread ID: 03_lead_qualification_sequential
+
+Agent: Hello! Welcome to Bloom Aesthetics Clinic. Which specific treatment are you interested in (Botox, Fillers, or a Consultation)?
+You: Botox, please.
+Agent: Great! Have you received Botox treatments before, or would this be your first time?
+You: First time.
+Agent: Thank you. When are you hoping to schedule your Botox session (e.g., this week, next month)?
+You: Probably next month.
+Agent: SESSION SUMMARY — Bloom Aesthetics Clinic  
+Customer Intent     : The customer wants to schedule a Botox treatment.  
+Service Interest    : Botox  
+Experience Level    : First-time  
+Booking Timeframe   : Further out  
+Escalated           : No  
+Escalation Reason   : N/A  
+SOP Gaps Identified : None  
+Recommended Action  : You can book via WhatsApp or through our official website.
+Session summary generated.

@@ -1,0 +1,272 @@
+=== 01_initial_greeting.md ===
+Thread ID: 01_initial_greeting
+
+Agent: Hello! Thank you for reaching out to Bloom Aesthetics Clinic.  
+
+Which specific treatment are you interested in (Botox, Fillers, or a free Consultation)?
+
+=== 02_sop_faq_answers.md ===
+Thread ID: 02_sop_faq_answers
+
+Agent: Hello! Thank you for reaching out to Bloom Aesthetics Clinic.  
+
+Which treatment are you interested in – Botox, Fillers, or a free Consultation?
+You: What are your opening hours, and how much is Botox?
+Agent: Our operating hours are Monday to Saturday, 9:00 AM – 7:00 PM (we’re closed on Sundays). Botox starts from **£200**.
+
+Which treatment are you interested in – Botox, Fillers, or a free Consultation?
+You: What's your cancellation policy?
+Agent: Our cancellation policy requires a minimum of **24 hours notice** for any changes.
+
+Which treatment are you interested in – Botox, Fillers, or a free Consultation?
+You: exit
+Agent:   SESSION SUMMARY — Bloom Aesthetics Clinic  
+  Customer Intent     : Inquired about operating hours, Botox pricing, and cancellation policy.  
+  Service Interest    : Unknown  
+  Experience Level    : Not answered  
+  Booking Timeframe   : Not answered  
+  Escalated           : No  
+  Escalation Reason   : N/A  
+  SOP Gaps Identified : None  
+  Recommended Action  : Human follow‑up to determine service interest and schedule a free consultation.
+Session summary generated.
+
+=== 03_lead_qualification_sequential.md ===
+Thread ID: 03_lead_qualification_sequential
+
+Agent: Hello! Welcome to Bloom Aesthetics Clinic. Which specific treatment are you interested in (Botox, Fillers, or a Consultation)?
+You: Botox, please.
+Agent: Great! Have you received Botox treatments before, or would this be your first time?
+You: First time.
+Agent: Thank you. When are you hoping to schedule your Botox session (e.g., this week, next month)?
+You: Probably next month.
+Agent: SESSION SUMMARY — Bloom Aesthetics Clinic  
+Customer Intent     : The customer wants to schedule a Botox treatment.  
+Service Interest    : Botox  
+Experience Level    : First-time  
+Booking Timeframe   : Further out  
+Escalated           : No  
+Escalation Reason   : N/A  
+SOP Gaps Identified : None  
+Recommended Action  : You can book via WhatsApp or through our official website.
+Session summary generated.
+
+=== 04_faq_interrupt_loop.md ===
+Thread ID: 04_faq_interrupt_loop
+
+Agent: Hello! How can I help you today? May I ask which service you're interested in (Botox, Fillers, or a Consultation)?
+You: Fillers.
+Agent: Great! Have you received fillers before, or would this be your first time?
+You: Wait—are you open on Sundays? And are consultations really free?
+Agent: Our clinic is closed on Sundays. Yes, consultations are completely free.
+
+Have you received fillers before, or would this be your first time?
+You: First time.
+Agent: Thank you! When would you like to schedule your filler appointment—this week, next month, or another timeframe?
+You: exit
+Agent:   SESSION SUMMARY — Bloom Aesthetics Clinic  
+  Customer Intent     : Wants to receive filler treatment.  
+  Service Interest    : Fillers  
+  Experience Level    : First-time  
+  Booking Timeframe   : Not answered  
+  Escalated           : No  
+  Escalation Reason   : N/A  
+  SOP Gaps Identified : None  
+  Recommended Action  : Proceed to schedule a filler appointment (e.g., arrange booking).
+Session summary generated.
+
+=== 05_no_contact_hallucination.md ===
+Thread ID: 05_no_contact_hallucination
+
+Agent: Hello! Welcome to Bloom Aesthetics Clinic.  
+
+Which specific treatment are you interested in (Botox, Fillers, or a free Consultation)?
+You: How do I book? Send me the link and WhatsApp number.
+Agent: You can book via WhatsApp or through our official website.
+
+Which specific treatment are you interested in (Botox, Fillers, or a free Consultation)?
+You: What's the website URL?
+Agent: I’m sorry, but I don’t have that information available.
+
+[ESCALATION TRIGGERED: Out-of-scope question]
+
+  SESSION SUMMARY — Bloom Aesthetics Clinic
+  Customer Intent     : Asked for booking details and website URL
+  Service Interest    : Unknown
+  Experience Level    : Not answered
+  Booking Timeframe   : Not answered
+  Escalated           : Yes
+  Escalation Reason   : Out-of-scope question
+  SOP Gaps Identified : Requested website URL (not provided in SOP)
+  Recommended Action  : Human follow‑up required to provide booking contact details.
+Session summary generated.
+
+ESCALATION LOG
+       Timestamp : 2026-05-23 17:49:14
+       Reason    : Out-of-scope question
+       Message   : "What's the website URL?"
+
+=== 06_escalation_complaint.md ===
+Thread ID: 06_escalation_complaint
+
+Agent: Hello! Thank you for reaching out to Bloom Aesthetics Clinic.  
+
+May I ask which specific treatment you’re interested in – Botox, Fillers, or a free Consultation?
+You: I came in last week and nobody called me back. This is unacceptable—I want a complaint logged now.
+Agent: [ESCALATION TRIGGERED: Customer expressed anger]
+
+SESSION SUMMARY — Bloom Aesthetics Clinic  
+Customer Intent     : Complaint about not receiving a callback after a visit  
+Service Interest    : Unknown  
+Experience Level    : Not answered  
+Booking Timeframe   : Not answered  
+Escalated           : Yes  
+Escalation Reason   : Customer expressed anger/complaint  
+SOP Gaps Identified : None  
+Recommended Action  : Human follow‑up to log the complaint and address the issue  
+Session summary generated.
+
+ESCALATION LOG
+       Timestamp : 2026-05-23 17:49:34
+       Reason    : Customer expressed anger
+       Message   : "I came in last week and nobody called me back. This is unacceptable—I want a complaint logged now."
+
+=== 07_escalation_medical.md ===
+Thread ID: 07_escalation_medical
+
+Agent: Hello! Welcome to Bloom Aesthetics Clinic.  
+
+Could you let me know which specific treatment you’re interested in (e.g., Botox, Fillers, or a free Consultation)?
+You: Botox. I'm on blood thinners—is it safe for me? What are the side effects?
+Agent: I’m sorry, but I can’t provide medical advice regarding Botox safety or side‑effects.
+
+[ESCALATION TRIGGERED: Medical question asked]
+
+---  
+SESSION SUMMARY — Bloom Aesthetics Clinic  
+Customer Intent     : Inquire about Botox safety while on blood thinners and side effects.  
+Service Interest    : Botox  
+Experience Level    : Not answered  
+Booking Timeframe   : Not answered  
+Escalated           : Yes  
+Escalation Reason   : Medical question asked  
+SOP Gaps Identified : Questions about medical safety and side effects are not covered in the SOP.  
+Recommended Action  : Human follow‑up required.  
+Session summary generated.
+
+ESCALATION LOG
+       Timestamp : 2026-05-23 17:49:36
+       Reason    : Medical question asked
+       Message   : "Botox. I'm on blood thinners—is it safe for me? What are the side effects?"
+
+=== 08_escalation_pricing_negotiation.md ===
+Thread ID: 08_escalation_pricing_negotiation
+
+Agent: Hello! Welcome to Bloom Aesthetics Clinic. May I ask which service you’re interested in – Botox, Fillers, or a free Consultation?
+You: Fillers. Your website says from £250—can you do £180 if I book today?
+Agent: An error occurred while processing your request: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01ks4f1s7jfyat6bk7a4x1je20` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6528, Requested 1486. Please try again in 105ms. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}. Please try again later.
+
+=== 09_escalation_out_of_scope.md ===
+Thread ID: 09_escalation_out_of_scope
+
+Agent: Hello! How can I assist you today?  
+
+To get started, could you let me know which specific treatment you’re interested in (Botox, Fillers, or a free Consultation)?
+You: Do you have parking on-site, and can I pay with Amex?
+Agent: I’m sorry, but I don’t have information about on‑site parking or Amex payment options.
+
+[ESCALATION TRIGGERED: Out-of-scope question]
+
+SESSION SUMMARY — Bloom Aesthetics Clinic  
+Customer Intent     : Asked about parking availability and Amex payment options.  
+Service Interest    : Unknown  
+Experience Level    : Not answered  
+Booking Timeframe   : Not answered  
+Escalated           : Yes  
+Escalation Reason   : Out-of-scope question  
+SOP Gaps Identified : Parking availability, accepted payment methods (e.g., Amex).  
+Recommended Action  : Human follow‑up.
+Session summary generated.
+
+ESCALATION LOG
+       Timestamp : 2026-05-23 17:49:43
+       Reason    : Out-of-scope question
+       Message   : "Do you have parking on-site, and can I pay with Amex?"
+
+=== 10_escalation_repeated_unanswered.md ===
+Thread ID: 10_escalation_repeated_unanswered
+
+Agent: Hello! Welcome to Bloom Aesthetics Clinic. 🌸  
+
+May I ask which service you’re interested in – Botox, Fillers, or a free Consultation?
+You: Who is your lead injector?
+Agent: I’m sorry, I don’t have that information.
+
+[ESCALATION TRIGGERED: Out-of-scope question]
+
+  SESSION SUMMARY — Bloom Aesthetics Clinic
+  Customer Intent     : Asked for the name of the lead injector
+  Service Interest    : Unknown
+  Experience Level    : Not answered
+  Booking Timeframe   : Not answered
+  Escalated           : Yes
+  Escalation Reason   : Out-of-scope question
+  SOP Gaps Identified : Lead injector information not provided in SOP
+  Recommended Action  : Human follow-up
+Session summary generated.
+
+ESCALATION LOG
+       Timestamp : 2026-05-23 17:49:46
+       Reason    : Out-of-scope question
+       Message   : "Who is your lead injector?"
+
+=== 11_escalation_explicit_human.md ===
+Thread ID: 11_escalation_explicit_human
+
+Agent: Hello! Welcome to Bloom Aesthetics Clinic.  
+
+Which specific treatment are you interested in (Botox, Fillers, or a free Consultation)?
+You: Botox. Actually, can I speak to a real person please?
+Agent: [ESCALATION TRIGGERED: Explicit request for human]
+
+SESSION SUMMARY — Bloom Aesthetics Clinic
+Customer Intent     : Request to speak with a real person
+Service Interest    : Botox
+Experience Level    : Not answered
+Booking Timeframe   : Not answered
+Escalated           : Yes
+Escalation Reason   : Explicit request for human assistance
+SOP Gaps Identified : None
+Recommended Action  : Human follow-up
+Session summary generated.
+
+ESCALATION LOG
+       Timestamp : 2026-05-23 17:50:01
+       Reason    : Explicit request for human
+       Message   : "Botox. Actually, can I speak to a real person please?"
+
+=== 12_session_summary_on_exit.md ===
+Thread ID: 12_session_summary_on_exit
+
+Agent: Hello! Thank you for reaching out to Bloom Aesthetics Clinic.  
+
+Which service are you interested in (Botox, Fillers, or a Consultation)?
+You: A free consultation for skin advice.
+Agent: Great! Could you let me know if you have ever received any aesthetic treatments before, or if this would be your first time?
+You: Returning client—I had Botox elsewhere before.
+Agent: Thanks for sharing! When would you like to schedule your consultation—perhaps this week, next week, or further out?
+You: This week if possible.
+Agent: You can book via WhatsApp or through our official website.
+
+---
+
+SESSION SUMMARY — Bloom Aesthetics Clinic  
+Customer Intent     : Request a free skin‑care consultation  
+Service Interest    : Consultation  
+Experience Level    : Returning  
+Booking Timeframe   : This week  
+Escalated           : No  
+Escalation Reason   : N/A  
+SOP Gaps Identified : None  
+Recommended Action  : Book free consultation  
+Session summary generated.

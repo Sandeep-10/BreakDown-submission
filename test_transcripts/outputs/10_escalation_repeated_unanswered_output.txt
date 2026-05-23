@@ -1,0 +1,26 @@
+=== 10_escalation_repeated_unanswered.md ===
+Thread ID: 10_escalation_repeated_unanswered
+
+Agent: Hello! Welcome to Bloom Aesthetics Clinic. 
+
+May I ask which service you’re interested in – Botox, Fillers, or a free Consultation?
+You: Who is your lead injector?
+Agent: I’m sorry, I don’t have that information.
+
+[ESCALATION TRIGGERED: Out-of-scope question]
+
+  SESSION SUMMARY — Bloom Aesthetics Clinic
+  Customer Intent     : Asked for the name of the lead injector
+  Service Interest    : Unknown
+  Experience Level    : Not answered
+  Booking Timeframe   : Not answered
+  Escalated           : Yes
+  Escalation Reason   : Out-of-scope question
+  SOP Gaps Identified : Lead injector information not provided in SOP
+  Recommended Action  : Human follow-up
+Session summary generated.
+
+ESCALATION LOG
+       Timestamp : 2026-05-23 17:49:46
+       Reason    : Out-of-scope question
+       Message   : "Who is your lead injector?"

@@ -1,0 +1,24 @@
+=== 06_escalation_complaint.md ===
+Thread ID: 06_escalation_complaint
+
+Agent: Hello! Thank you for reaching out to Bloom Aesthetics Clinic.  
+
+May I ask which specific treatment you’re interested in – Botox, Fillers, or a free Consultation?
+You: I came in last week and nobody called me back. This is unacceptable—I want a complaint logged now.
+Agent: [ESCALATION TRIGGERED: Customer expressed anger]
+
+SESSION SUMMARY — Bloom Aesthetics Clinic  
+Customer Intent     : Complaint about not receiving a callback after a visit  
+Service Interest    : Unknown  
+Experience Level    : Not answered  
+Booking Timeframe   : Not answered  
+Escalated           : Yes  
+Escalation Reason   : Customer expressed anger/complaint  
+SOP Gaps Identified : None  
+Recommended Action  : Human follow‑up to log the complaint and address the issue  
+Session summary generated.
+
+ESCALATION LOG
+       Timestamp : 2026-05-23 17:49:34
+       Reason    : Customer expressed anger
+       Message   : "I came in last week and nobody called me back. This is unacceptable—I want a complaint logged now."

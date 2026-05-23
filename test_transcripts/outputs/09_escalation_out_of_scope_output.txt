@@ -1,0 +1,26 @@
+=== 09_escalation_out_of_scope.md ===
+Thread ID: 09_escalation_out_of_scope
+
+Agent: Hello! How can I assist you today?  
+
+To get started, could you let me know which specific treatment you’re interested in (Botox, Fillers, or a free Consultation)?
+You: Do you have parking on-site, and can I pay with Amex?
+Agent: I’m sorry, but I don’t have information about on‑site parking or Amex payment options.
+
+[ESCALATION TRIGGERED: Out-of-scope question]
+
+SESSION SUMMARY — Bloom Aesthetics Clinic  
+Customer Intent     : Asked about parking availability and Amex payment options.  
+Service Interest    : Unknown  
+Experience Level    : Not answered  
+Booking Timeframe   : Not answered  
+Escalated           : Yes  
+Escalation Reason   : Out-of-scope question  
+SOP Gaps Identified : Parking availability, accepted payment methods (e.g., Amex).  
+Recommended Action  : Human follow‑up.
+Session summary generated.
+
+ESCALATION LOG
+       Timestamp : 2026-05-23 17:49:43
+       Reason    : Out-of-scope question
+       Message   : "Do you have parking on-site, and can I pay with Amex?"

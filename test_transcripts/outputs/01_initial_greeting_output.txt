@@ -1,0 +1,6 @@
+=== 01_initial_greeting.md ===
+Thread ID: 01_initial_greeting
+
+Agent: Hello! Thank you for reaching out to Bloom Aesthetics Clinic.  
+
+Which specific treatment are you interested in (Botox, Fillers, or a free Consultation)?

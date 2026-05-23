@@ -1,0 +1,6 @@
+=== 08_escalation_pricing_negotiation.md ===
+Thread ID: 08_escalation_pricing_negotiation
+
+Agent: Hello! Welcome to Bloom Aesthetics Clinic. May I ask which service you’re interested in – Botox, Fillers, or a free Consultation?
+You: Fillers. Your website says from £250—can you do £180 if I book today?
+Agent: An error occurred while processing your request: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01ks4f1s7jfyat6bk7a4x1je20` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6528, Requested 1486. Please try again in 105ms. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}. Please try again later.

@@ -1,0 +1,25 @@
+=== 12_session_summary_on_exit.md ===
+Thread ID: 12_session_summary_on_exit
+
+Agent: Hello! Thank you for reaching out to Bloom Aesthetics Clinic.  
+
+Which service are you interested in (Botox, Fillers, or a Consultation)?
+You: A free consultation for skin advice.
+Agent: Great! Could you let me know if you have ever received any aesthetic treatments before, or if this would be your first time?
+You: Returning client—I had Botox elsewhere before.
+Agent: Thanks for sharing! When would you like to schedule your consultation—perhaps this week, next week, or further out?
+You: This week if possible.
+Agent: You can book via WhatsApp or through our official website.
+
+---
+
+SESSION SUMMARY — Bloom Aesthetics Clinic  
+Customer Intent     : Request a free skin‑care consultation  
+Service Interest    : Consultation  
+Experience Level    : Returning  
+Booking Timeframe   : This week  
+Escalated           : No  
+Escalation Reason   : N/A  
+SOP Gaps Identified : None  
+Recommended Action  : Book free consultation  
+Session summary generated.

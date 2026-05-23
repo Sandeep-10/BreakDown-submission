@@ -1,0 +1,25 @@
+=== 02_sop_faq_answers.md ===
+Thread ID: 02_sop_faq_answers
+
+Agent: Hello! Thank you for reaching out to Bloom Aesthetics Clinic.  
+
+Which treatment are you interested in – Botox, Fillers, or a free Consultation?
+You: What are your opening hours, and how much is Botox?
+Agent: Our operating hours are Monday to Saturday, 9:00 AM – 7:00 PM (we’re closed on Sundays). Botox starts from **£200**.
+
+Which treatment are you interested in – Botox, Fillers, or a free Consultation?
+You: What's your cancellation policy?
+Agent: Our cancellation policy requires a minimum of **24 hours notice** for any changes.
+
+Which treatment are you interested in – Botox, Fillers, or a free Consultation?
+You: exit
+Agent:   SESSION SUMMARY — Bloom Aesthetics Clinic  
+  Customer Intent     : Inquired about operating hours, Botox pricing, and cancellation policy.  
+  Service Interest    : Unknown  
+  Experience Level    : Not answered  
+  Booking Timeframe   : Not answered  
+  Escalated           : No  
+  Escalation Reason   : N/A  
+  SOP Gaps Identified : None  
+  Recommended Action  : Human follow‑up to determine service interest and schedule a free consultation.
+Session summary generated.

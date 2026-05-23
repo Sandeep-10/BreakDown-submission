@@ -1,0 +1,23 @@
+=== 04_faq_interrupt_loop.md ===
+Thread ID: 04_faq_interrupt_loop
+
+Agent: Hello! How can I help you today? May I ask which service you're interested in (Botox, Fillers, or a Consultation)?
+You: Fillers.
+Agent: Great! Have you received fillers before, or would this be your first time?
+You: Wait—are you open on Sundays? And are consultations really free?
+Agent: Our clinic is closed on Sundays. Yes, consultations are completely free.
+
+Have you received fillers before, or would this be your first time?
+You: First time.
+Agent: Thank you! When would you like to schedule your filler appointment—this week, next month, or another timeframe?
+You: exit
+Agent:   SESSION SUMMARY — Bloom Aesthetics Clinic  
+  Customer Intent     : Wants to receive filler treatment.  
+  Service Interest    : Fillers  
+  Experience Level    : First-time  
+  Booking Timeframe   : Not answered  
+  Escalated           : No  
+  Escalation Reason   : N/A  
+  SOP Gaps Identified : None  
+  Recommended Action  : Proceed to schedule a filler appointment (e.g., arrange booking).
+Session summary generated.

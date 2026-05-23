@@ -1,0 +1,24 @@
+=== 11_escalation_explicit_human.md ===
+Thread ID: 11_escalation_explicit_human
+
+Agent: Hello! Welcome to Bloom Aesthetics Clinic.  
+
+Which specific treatment are you interested in (Botox, Fillers, or a free Consultation)?
+You: Botox. Actually, can I speak to a real person please?
+Agent: [ESCALATION TRIGGERED: Explicit request for human]
+
+SESSION SUMMARY — Bloom Aesthetics Clinic
+Customer Intent     : Request to speak with a real person
+Service Interest    : Botox
+Experience Level    : Not answered
+Booking Timeframe   : Not answered
+Escalated           : Yes
+Escalation Reason   : Explicit request for human assistance
+SOP Gaps Identified : None
+Recommended Action  : Human follow-up
+Session summary generated.
+
+ESCALATION LOG
+       Timestamp : 2026-05-23 17:50:01
+       Reason    : Explicit request for human
+       Message   : "Botox. Actually, can I speak to a real person please?"

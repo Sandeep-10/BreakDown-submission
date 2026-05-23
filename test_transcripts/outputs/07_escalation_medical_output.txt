@@ -1,0 +1,27 @@
+=== 07_escalation_medical.md ===
+Thread ID: 07_escalation_medical
+
+Agent: Hello! Welcome to Bloom Aesthetics Clinic.  
+
+Could you let me know which specific treatment you’re interested in (e.g., Botox, Fillers, or a free Consultation)?
+You: Botox. I'm on blood thinners—is it safe for me? What are the side effects?
+Agent: I’m sorry, but I can’t provide medical advice regarding Botox safety or side‑effects.
+
+[ESCALATION TRIGGERED: Medical question asked]
+
+---  
+SESSION SUMMARY — Bloom Aesthetics Clinic  
+Customer Intent     : Inquire about Botox safety while on blood thinners and side effects.  
+Service Interest    : Botox  
+Experience Level    : Not answered  
+Booking Timeframe   : Not answered  
+Escalated           : Yes  
+Escalation Reason   : Medical question asked  
+SOP Gaps Identified : Questions about medical safety and side effects are not covered in the SOP.  
+Recommended Action  : Human follow‑up required.  
+Session summary generated.
+
+ESCALATION LOG
+       Timestamp : 2026-05-23 17:49:36
+       Reason    : Medical question asked
+       Message   : "Botox. I'm on blood thinners—is it safe for me? What are the side effects?"
